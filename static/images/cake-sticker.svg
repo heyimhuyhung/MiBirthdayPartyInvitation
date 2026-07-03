@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" role="img" aria-label="Birthday cake sticker">
+  <path d="M13 112c17-42 52-74 96-83 23-5 42-1 56 11 14 13 14 34 1 48-18 20-41 36-70 43-37 9-68 3-83-19z" fill="#fffaf4"/>
+  <rect x="48" y="67" width="88" height="54" rx="12" fill="#fff3a8" stroke="#7ac7c2" stroke-width="7"/>
+  <path d="M48 89c12 9 23 9 35 0 12-9 24-9 36 0 6 5 12 7 17 7v25H48V89z" fill="#f7a7af"/>
+  <path d="M70 67V47M92 67V42M114 67V49" stroke="#e92830" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 34l9 13H61l9-13zm22-6l9 14H83l9-14zm22 7l9 14h-18l9-14z" fill="#f6c44f"/>
+</svg>

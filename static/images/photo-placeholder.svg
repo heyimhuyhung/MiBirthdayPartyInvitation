@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" role="img" aria-labelledby="title desc">
+  <title id="title">Photo placeholder</title>
+  <desc id="desc">A warm placeholder image for the birthday website.</desc>
+  <rect width="720" height="840" rx="34" fill="#fffaf4"/>
+  <rect x="52" y="52" width="616" height="668" rx="24" fill="#f9d8d6"/>
+  <circle cx="360" cy="270" r="124" fill="#e92830"/>
+  <path d="M158 704c36-156 132-244 202-244s166 88 202 244H158z" fill="#bd151d"/>
+  <path d="M132 112h456v68H132z" fill="#fff3a8" opacity=".8"/>
+  <text x="360" y="772" text-anchor="middle" font-size="38" font-family="Segoe Print, Comic Sans MS, cursive" fill="#27211f">Add your photo here</text>
+</svg>

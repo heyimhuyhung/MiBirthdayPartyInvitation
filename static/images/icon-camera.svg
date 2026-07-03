@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Camera">
+  <g fill="none" stroke="#fffaf4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 27h13l5-7h12l5 7h13v32H16z"/>
+    <circle cx="40" cy="43" r="11"/>
+    <path d="M23 34h8"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" role="img" aria-label="Birthday cap sticker">
+  <path d="M35 149L75 17c2-7 12-7 15 0l42 132c2 7-5 13-11 9L83 136l-37 22c-6 4-13-2-11-9z" fill="#fffaf4"/>
+  <path d="M46 143L81 28l35 115-35-20-35 20z" fill="#fff3a8" stroke="#27211f" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M62 82l38-15M56 103l52-20M51 124l63-25" stroke="#e92830" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="82" cy="25" r="14" fill="#3bb7b0" stroke="#27211f" stroke-width="5"/>
+</svg>

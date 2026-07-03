@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 170" role="img" aria-label="Star sticker">
+  <g fill="#fffaf4" stroke="#fffaf4" stroke-width="18" stroke-linejoin="round">
+    <path d="M57 19l10 25 27 2-21 17 7 26-23-14-23 14 7-26-21-17 27-2 10-25z"/>
+    <path d="M154 46l8 21 23 2-18 14 6 22-19-12-20 12 6-22-18-14 23-2 9-21z"/>
+    <path d="M97 92l11 27 29 2-23 18 8 28-25-15-25 15 8-28-23-18 29-2 11-27z"/>
+  </g>
+  <g fill="#3bb7b0" stroke="#27211f" stroke-width="6" stroke-linejoin="round">
+    <path d="M57 19l10 25 27 2-21 17 7 26-23-14-23 14 7-26-21-17 27-2 10-25z"/>
+    <path d="M154 46l8 21 23 2-18 14 6 22-19-12-20 12 6-22-18-14 23-2 9-21z"/>
+    <path d="M97 92l11 27 29 2-23 18 8 28-25-15-25 15 8-28-23-18 29-2 11-27z"/>
+  </g>
+</svg>
